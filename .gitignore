@@ -1,0 +1,8 @@
+/raw/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+*.log
+.ruff_cache/

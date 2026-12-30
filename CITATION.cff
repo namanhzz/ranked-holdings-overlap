@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this release and the associated study when using these data or programs."
+title: "Replication data and code for What can top holdings tell us about shared financial exposures?"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Le
+    given-names: Nam Anh
+    affiliation: National Economics University
+    orcid: "https://orcid.org/0009-0005-0265-3122"
+repository-code: "https://github.com/namanhzz/ranked-holdings-overlap"
+keywords:
+  - portfolio overlap
+  - holdings disclosure
+  - exchange-traded funds
+  - partial identification

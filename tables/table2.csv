@@ -1,0 +1,5 @@
+sample,pairs,depth,limit_pct,within_ignored,above_ignored,unresolved_ignored,within_used,above_used,unresolved_used
+prime,126,10,50,3,2,121,24,2,100
+bank,870,5,50,119,2,749,480,2,388
+treasury,16,20,50,0,0,16,0,0,16
+treasury,16,20,25,0,4,12,0,4,12

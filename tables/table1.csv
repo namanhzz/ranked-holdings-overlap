@@ -1,0 +1,5 @@
+weights,rank,within,above,unresolved,within_pct,above_pct,unresolved_pct
+exact,ignored,0,0,210,0.0,0.0,100.0
+exact,used,53,0,157,25.2,0.0,74.8
+rounded,ignored,0,0,210,0.0,0.0,100.0
+rounded,used,52,0,158,24.8,0.0,75.2

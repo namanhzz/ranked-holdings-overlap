@@ -1,0 +1,9 @@
+limit_pct,exact_ignored_within,exact_ignored_above,exact_ignored_unresolved,exact_used_within,exact_used_above,exact_used_unresolved,rounded_ignored_within,rounded_ignored_above,rounded_ignored_unresolved,rounded_used_within,rounded_used_above,rounded_used_unresolved
+10,0,11,199,1,11,198,0,11,199,1,11,198
+20,3,6,201,13,6,191,3,6,201,13,6,191
+30,10,5,195,48,5,157,10,5,195,47,5,158
+40,25,4,181,99,4,107,25,4,181,98,4,108
+50,39,0,171,143,0,67,38,0,172,141,0,69
+60,53,0,157,164,0,46,53,0,157,163,0,47
+70,69,0,141,181,0,29,68,0,142,181,0,29
+80,85,0,125,190,0,20,85,0,125,190,0,20
